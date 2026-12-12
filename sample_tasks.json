@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Buy notebooks",
+    "due": "2026-12-12",
+    "done": false
+  },
+  {
+    "id": 2,
+    "title": "Submit the lab record",
+    "due": "2026-12-09",
+    "done": true
+  },
+  {
+    "id": 3,
+    "title": "Revise chapter 4",
+    "due": null,
+    "done": false
+  },
+  {
+    "id": 4,
+    "title": "Pay the hostel mess bill",
+    "due": "2026-12-08",
+    "done": false
+  },
+  {
+    "id": 5,
+    "title": "Call home",
+    "due": null,
+    "done": true
+  },
+  {
+    "id": 6,
+    "title": "Practise the presentation",
+    "due": "2026-12-10",
+    "done": false
+  }
+]
